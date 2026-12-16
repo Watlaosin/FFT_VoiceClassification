@@ -1,8 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
-models/*.joblib
-Output/
+
 Datasets/raw/
 Datasets/train/
 Datasets/test/
